@@ -1,0 +1,6 @@
+{
+  "name": "https://github.com/princy-prajapati/gearguard",
+  "description": "The Ultimate Maintenance Tracker. AI-powered industrial asset and workflow management system.",
+  "requestFramePermissions": [],
+  "prompt": "Build a comprehensive maintenance management system with dashboard, Kanban requests, equipment tracking, and AI-powered maintenance suggestions."
+}
